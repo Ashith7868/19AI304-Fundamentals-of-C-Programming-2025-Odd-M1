@@ -207,7 +207,7 @@ int main() {
 }
 ```
 # Output:
-<img width="1170" height="833" alt="image-1" src="https://github.com/user-attachments/assets/b592449c-3593-44b1-aee8-ca89d45a43b1" />
+<img width="1170" height="833" alt="image-1" src="https://github.com/user-attachments/assets/ea9a3570-dca7-4d0a-a853-9288ff7364e1" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -285,10 +285,10 @@ int main() {
 # Output:
 
 
+<img width="450" height="295" alt="image-4" src="https://github.com/user-attachments/assets/ae8634ec-1e4e-41f8-bb05-69a3637f904b" />
+<img width="385" height="268" alt="image-3" src="https://github.com/user-attachments/assets/bf00de9f-b116-424a-b8de-e2a764d02eac" />
+<img width="1159" height="697" alt="image-2" src="https://github.com/user-attachments/assets/a2d4cc70-7be0-4aa1-b6a9-137484170a3b" />
 
-<img width="1159" height="697" alt="image-2" src="https://github.com/user-attachments/assets/4bbd94cc-a189-4269-8ba0-359b25ed3e77" />
-<img width="385" height="268" alt="image-3" src="https://github.com/user-attachments/assets/0d00bf3e-be9d-4e5b-9521-d1ee46aa6167" />
-<<img width="450" height="295" alt="image-4" src="https://github.com/user-attachments/assets/a49525bb-ce35-451c-8292-5e73cefb87a4" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
