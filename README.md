@@ -38,7 +38,7 @@ int main() {
 }
 ```
 # Output:
-<img width="1301" height="367" alt="Screenshot 2026-05-26 112044" src="https://github.com/user-attachments/assets/3598e5f7-f579-4aa7-bf0f-ec20b7ea63cb" />
+<img width="1301" height="367" alt="Screenshot 2026-05-26 112044" src="https://github.com/user-attachments/assets/af366575-693f-403a-8611-1f4ec90cbac2" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -86,7 +86,7 @@ int main() {
 }
 ```
 # Output:
-<img width="1241" height="346" alt="image" src="https://github.com/user-attachments/assets/6f12df01-ef1a-49de-b833-179734381e8b" />
+<img width="1241" height="346" alt="image" src="https://github.com/user-attachments/assets/df9d342a-b93a-465a-be73-df64427ae3b7" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -131,7 +131,7 @@ int main() {
 }
 ```
 # Output:
-<img width="1376" height="426" alt="Screenshot 2026-05-26 113008" src="https://github.com/user-attachments/assets/e99dc075-3afb-44ae-b4cc-a70d9ec7e58b" />
+<img width="1376" height="426" alt="Screenshot 2026-05-26 113008" src="https://github.com/user-attachments/assets/3b96c792-b285-406f-93a5-7ebe10b691f6" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -207,7 +207,7 @@ int main() {
 }
 ```
 # Output:
-<img width="1170" height="833" alt="image-1" src="https://github.com/user-attachments/assets/ea9a3570-dca7-4d0a-a853-9288ff7364e1" />
+<img width="1170" height="833" alt="image-1" src="https://github.com/user-attachments/assets/0a222e25-84d4-43f4-a48c-05204abe1078" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -283,12 +283,9 @@ int main() {
 }
 ```
 # Output:
-
-
-<img width="450" height="295" alt="image-4" src="https://github.com/user-attachments/assets/ae8634ec-1e4e-41f8-bb05-69a3637f904b" />
-<img width="385" height="268" alt="image-3" src="https://github.com/user-attachments/assets/bf00de9f-b116-424a-b8de-e2a764d02eac" />
-<img width="1159" height="697" alt="image-2" src="https://github.com/user-attachments/assets/a2d4cc70-7be0-4aa1-b6a9-137484170a3b" />
-
+<img width="450" height="295" alt="image-4" src="https://github.com/user-attachments/assets/ad0673a9-093b-4be3-9cae-ef528aaf28a8" />
+<img width="385" height="268" alt="image-3" src="https://github.com/user-attachments/assets/edc6663f-02ec-4d26-ab7f-568bc83c200a" />
+<img width="1159" height="697" alt="image-2" src="https://github.com/user-attachments/assets/f51d28d9-49c1-4a02-931c-f674f57bf617" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
