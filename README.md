@@ -132,6 +132,7 @@ int main() {
 ```
 # Output:
 <img width="1376" height="426" alt="Screenshot 2026-05-26 113008" src="https://github.com/user-attachments/assets/3b96c792-b285-406f-93a5-7ebe10b691f6" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -207,7 +208,7 @@ int main() {
 }
 ```
 # Output:
-<img width="1170" height="833" alt="image-1" src="https://github.com/user-attachments/assets/0a222e25-84d4-43f4-a48c-05204abe1078" />
+<img width="1170" height="833" alt="image-1" src="https://github.com/user-attachments/assets/c9d4b30f-af3a-4648-9673-ba55410a056b" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -283,10 +284,8 @@ int main() {
 }
 ```
 # Output:
-<img width="450" height="295" alt="image-4" src="https://github.com/user-attachments/assets/ad0673a9-093b-4be3-9cae-ef528aaf28a8" />
-<img width="385" height="268" alt="image-3" src="https://github.com/user-attachments/assets/edc6663f-02ec-4d26-ab7f-568bc83c200a" />
-<img width="1159" height="697" alt="image-2" src="https://github.com/user-attachments/assets/f51d28d9-49c1-4a02-931c-f674f57bf617" />
+<img width="1159" height="697" alt="image-2" src="https://github.com/user-attachments/assets/9d16dc2b-abd4-4a00-8743-d2152ba5af15" />
+<img width="385" height="268" alt="image-3" src="https://github.com/user-attachments/assets/63b5043d-ea35-4404-9857-439e09d29519" />
+<img width="450" height="295" alt="image-4" src="https://github.com/user-attachments/assets/69abc8d2-05f4-4cbd-a788-4bd95cff8842" />
 # Result: 
-Thus, the program was implemented and executed successfully, and the required output was obtained.
-
-
+Thus, the program was implemented and executed successfully, and the required output has been obtained.
